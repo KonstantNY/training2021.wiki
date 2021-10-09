@@ -1,7 +1,7 @@
 Examples of execution screenshots:
 Manual input:
 
-![](https://1drv.ms/u/s!AoTk3CNFhIdmgeoOVARW-b7qEFYbtg?e=FEcuNH)
+https://1drv.ms/u/s!AoTk3CNFhIdmgeoOVARW-b7qEFYbtg?e=EBVGMR
 
 Predefined input in 3 cases, when lengths of the 'head' of the table with 'Students' name' and [first name + last name] differs, i.e. how alignment works:
 
