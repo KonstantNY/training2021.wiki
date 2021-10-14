@@ -1,1 +1,1 @@
-Welcome to the training2021 wiki!
+# Look trough all the comments in 'Issues' part
